@@ -6,7 +6,7 @@ do-md combines literal Markdown with small JavaScript blocks. The same template
 can read a document into data or write a document from that data. Editing uses
 recorded source ranges to preserve unrelated text.
 
-This checkout prepares **2.0.0-rc.3**. See the [changelog](CHANGELOG.md) and
+This checkout prepares **2.0.0-rc.4**. See the [changelog](CHANGELOG.md) and
 [migration guide](docs/migration-2.md) for breaking changes.
 
 ## Install

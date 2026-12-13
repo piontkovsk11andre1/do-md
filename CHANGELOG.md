@@ -1,6 +1,10 @@
 # Changelog
 
-## 2.0.0-rc.3 — unreleased
+## 2.0.0-rc.4 — unreleased
+
+- Refresh the lockfile to resolve security advisories in cross-spawn and minimatch.
+
+## 2.0.0-rc.3
 
 - Add optional standard Streamable HTTP MCP at `/mcp` with `do-md serve --mcp`.
 - Reuse one MCP tool/resource registration factory for stdio and HTTP transports.
