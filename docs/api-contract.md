@@ -1,4 +1,4 @@
-# Public contract — 2.0.0-rc.4
+# Public contract — 2.0.0-rc.5
 
 This candidate's supported surface is fixed here. Incompatible changes after a
 candidate is frozen require a new candidate number and migration notes. Public

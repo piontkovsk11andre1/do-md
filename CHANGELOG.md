@@ -1,6 +1,10 @@
 # Changelog
 
-## 2.0.0-rc.4 — unreleased
+## 2.0.0-rc.5 — unreleased
+
+- Publish any matching `v<version>` tag, stable or prerelease, to npm’s `latest` dist-tag.
+
+## 2.0.0-rc.4
 
 - Refresh the lockfile to resolve security advisories in cross-spawn and minimatch.
 
